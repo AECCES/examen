@@ -154,3 +154,4 @@ app.post('/api/pedidos', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Servidor silicioPA activo en http://localhost:${PORT}`);
 });
+app.use(express.static(__dirname));
